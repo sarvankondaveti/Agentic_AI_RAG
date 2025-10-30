@@ -71,7 +71,7 @@ crewai install
 
 ## Running the Project
 
-To kickstart your crew of AI agents and begin task execution, run this from the root folder of your project:
+To kickstart crew of AI agents and begin task execution, run this from the root folder of your project:
 
 ```bash
 crewai flow kickoff --directory /path/to/your/files --query "Tell me about Solar System."
@@ -87,9 +87,8 @@ The Agentic_RAG Crew is composed of multiple AI agents, each with unique roles, 
 
 ### Contact:
 If there is any confusion, you can reach out to me at 
-Email: vsahu@ucsd.edu
-LinkedIn: https://www.linkedin.com/in/vivekanand-sahu/
-
+Email: kondavetisarvan4005@gmail.com
+LinkedIn: https://www.linkedin.com/in/sarvan-kondaveti-b005021b7/
 
 
 Let's create wonders together with power and simplicity.
